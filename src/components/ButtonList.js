@@ -12,6 +12,7 @@ const DynamicButtons = () => {
     { id: 7, label: 'Cooking', onClick: () => console.log('Clicked Cooking') },
     { id: 8, label: 'Valentines', onClick: () => console.log('Clicked Valentines') },
     { id: 9, label: 'Mixes', onClick: () => console.log('Clicked Mixes') },
+    { id: 10, label: 'Matches', onClick: () => console.log('Clicked Matches') },
     
     
   ];
