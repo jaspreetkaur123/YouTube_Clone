@@ -31,7 +31,7 @@ return (
         <li>Music</li>
         <li>Sports</li>
         <li>Gaming</li>
-        <li>Movies</li>
+        <li>Movies Lists</li>
     </ul>
 
 </div>
