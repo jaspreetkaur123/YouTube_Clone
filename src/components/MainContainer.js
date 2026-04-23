@@ -4,7 +4,7 @@ import VideoContainer from './VideoContainer';
 
 const MainContainer = () => {
   return (
-    <div className='col-span-11 h-screen overflow-y-auto'>
+    <div className='col-span-11 h-screen overflow-y-hidden'>
         <ButtonList/>
         <VideoContainer/>
     </div>
